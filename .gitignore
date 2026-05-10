@@ -1,0 +1,12 @@
+.DS_Store
+
+out/
+logs/
+recordings/
+
+*.class
+*.log
+*.lck
+
+ videos/*
+!videos/dolby-1080p.mp4
